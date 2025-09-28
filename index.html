@@ -1,0 +1,2927 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>فن‌آموز زرین - آموزش حرفه‌ای کامپیوتر در زرین‌دشت | دوره‌های فنی حرفه‌ای</title>
+    <meta name="description" content="منابع آموزشی معتبر برای دانش‌آموزان فنی، شامل برنامه‌نویسی وب، تولید محتوای دیجیتال و یادگیری برنامه‌نویسی برای دانش‌آموزان در زرین‌دشت استان فارس">
+    <meta name="keywords" content="آموزش کامپیوتر زرین‌دشت, دوره‌های فنی حرفه‌ای زرین‌دشت, یادگیری برنامه‌نویسی برای دانش‌آموزان, چگونه وبسایت حرفه‌ای با PHP و MySQL بسازیم, تولید محتوای آموزشی الکترونیکی, هنرستان کامپیوتر فارس">
+    <meta name="author" content="فن‌آموز زرین - استان فارس">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://fanamooz-zarin.ir">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="فن‌آموز زرین - آموزش حرفه‌ای کامپیوتر در زرین‌دشت">
+    <meta property="og:description" content="منابع آموزشی معتبر برای دانش‌آموزان فنی، شامل برنامه‌نویسی وب و تولید محتوای دیجیتال">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fanamooz-zarin.ir">
+    <meta property="og:locale" content="fa_IR">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="فن‌آموز زرین - آموزش حرفه‌ای کامپیوتر">
+    <meta name="twitter:description" content="منابع آموزشی معتبر برای دانش‌آموزان فنی در زرین‌دشت">
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "فن‌آموز زرین",
+      "description": "مرکز تخصصی آموزش فنی و حرفه‌ای در زرین‌دشت استان فارس",
+      "url": "https://fanamooz-zarin.ir",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "زرین‌دشت",
+        "addressRegion": "فارس",
+        "addressCountry": "ایران"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+98-937-256-5994",
+        "contactType": "customer service"
+      },
+      "sameAs": [
+        "https://t.me/cszarindasht"
+      ]
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Professional Iranian Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Performance Optimization -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+    <meta name="theme-color" content="#F5F5DC">
+    <meta name="msapplication-TileColor" content="#F5F5DC">
+    
+    <!-- Accessibility -->
+    <meta name="color-scheme" content="light dark">
+    <link rel="manifest" href="/manifest.json">
+    <style>
+        :root {
+            /* Professional Educational Color Palette */
+            --primary-blue: #1E40AF;
+            --dark-blue: #1E3A8A;
+            --light-blue: #3B82F6;
+            --accent-blue: #60A5FA;
+            --bg-primary: #F8FAFC;
+            --bg-secondary: #F1F5F9;
+            --bg-tertiary: #E2E8F0;
+            --text-primary: #1E293B;
+            --text-secondary: #475569;
+            --text-muted: #64748B;
+            --white: #FFFFFF;
+            --success: #059669;
+            --warning: #D97706;
+            --danger: #DC2626;
+            
+            /* Glass Effect */
+            --glass-bg: rgba(30, 64, 175, 0.1);
+            --glass-border: rgba(30, 64, 175, 0.2);
+            --glass-shadow: 0 8px 32px rgba(30, 64, 175, 0.1);
+            
+            /* Shadows */
+            --shadow-sm: 0 1px 2px rgba(30, 64, 175, 0.1);
+            --shadow-md: 0 4px 6px rgba(30, 64, 175, 0.15);
+            --shadow-lg: 0 10px 15px rgba(30, 64, 175, 0.2);
+            --shadow-xl: 0 20px 25px rgba(30, 64, 175, 0.25);
+            
+            /* Transitions */
+            --transition-fast: all 0.2s ease;
+            --transition-normal: all 0.3s ease;
+            
+            /* Border Radius */
+            --radius-sm: 6px;
+            --radius-md: 8px;
+            --radius-lg: 12px;
+            --radius-xl: 16px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Vazirmatn', 'Tahoma', 'Arial', sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background: var(--bg-primary);
+            font-weight: 400;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Professional Header */
+        .header {
+            background: var(--white);
+            border-bottom: 2px solid var(--primary-blue);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-md);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: var(--transition-fast);
+            padding: 0.5rem 0;
+            border-bottom: 2px solid transparent;
+        }
+
+        .nav-menu a:hover {
+            color: var(--dark-blue);
+            border-bottom-color: var(--primary-blue);
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+            
+            .mobile-menu-toggle {
+                display: block;
+                background: var(--primary-blue);
+                border: none;
+                border-radius: var(--radius-sm);
+                padding: 0.75rem;
+                cursor: pointer;
+                transition: var(--transition-fast);
+                box-shadow: var(--shadow-md);
+            }
+            
+            .mobile-menu-toggle i {
+                color: var(--white);
+                font-size: 1rem;
+            }
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+        }
+
+        .header-main {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: var(--primary-gradient);
+            border: none;
+            border-radius: var(--border-radius-md);
+            padding: 0.75rem;
+            cursor: pointer;
+            transition: var(--transition-normal);
+            box-shadow: var(--shadow-md);
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+        }
+
+        .mobile-menu-toggle:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .mobile-menu-toggle i {
+            color: white;
+            font-size: 1.25rem;
+        }
+
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(28, 28, 28, 0.95);
+            backdrop-filter: blur(20px);
+            z-index: 2000;
+            padding: 2rem;
+            overflow-y: auto;
+        }
+
+        .mobile-nav.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .mobile-nav-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--accent-color);
+        }
+
+        .mobile-nav-close {
+            background: var(--primary-gradient);
+            border: none;
+            border-radius: var(--border-radius-md);
+            padding: 0.75rem;
+            cursor: pointer;
+            transition: var(--transition-normal);
+        }
+
+        .mobile-nav-close i {
+            color: white;
+            font-size: 1.25rem;
+        }
+
+        .mobile-nav-menu {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .mobile-nav-item {
+            background: var(--light-gradient);
+            border-radius: var(--border-radius-lg);
+            padding: 1rem;
+            border: 1px solid var(--bg-tertiary);
+            transition: var(--transition-normal);
+        }
+
+        .mobile-nav-item:hover {
+            background: var(--primary-gradient);
+            transform: translateX(4px);
+        }
+
+        .mobile-nav-item:hover a {
+            color: white;
+        }
+
+        .mobile-nav-item a {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: var(--transition-fast);
+        }
+
+        .mobile-nav-item i {
+            color: var(--primary-color);
+            font-size: 1.125rem;
+            min-width: 1.5rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .logo {
+            width: 200px;
+            height: 80px;
+            background: var(--primary-blue);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: var(--white);
+            font-weight: 800;
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition-fast);
+            cursor: pointer;
+            border: 3px solid var(--primary-blue);
+            animation: logoPopIn 0.4s ease-out;
+            position: relative;
+        }
+        
+        .logo::before {
+            content: '';
+            position: absolute;
+            top: -3px;
+            left: -3px;
+            right: -3px;
+            bottom: -3px;
+            background: linear-gradient(45deg, var(--primary-blue), var(--light-blue), var(--primary-blue));
+            border-radius: var(--radius-md);
+            z-index: -1;
+            opacity: 0.8;
+        }
+
+        @keyframes logoPopIn {
+            0% { 
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            100% { 
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .logo:hover {
+            border-color: var(--light-blue);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .header-text h1 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .header-text p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            font-weight: 400;
+        }
+
+        /* Professional Hero Section */
+        .hero {
+            background: var(--bg-secondary);
+            padding: 4rem 2rem;
+            text-align: center;
+            margin: 0;
+            border-bottom: 2px solid var(--primary-blue);
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+            font-weight: 400;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Modern Sections */
+        .section {
+            padding: 3rem 2rem;
+            margin: 2rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 2.5rem;
+            color: var(--primary-blue);
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -0.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: var(--primary-blue);
+            border-radius: var(--radius-sm);
+        }
+
+        /* Team Section - Professional Style */
+        .team-section {
+            background: var(--white);
+            border-bottom: 1px solid var(--bg-tertiary);
+            padding: 4rem 0;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .team-category {
+            background: var(--bg-secondary);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem;
+            box-shadow: var(--shadow-md);
+            border: 2px solid var(--bg-tertiary);
+            transition: var(--transition-normal);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .team-category::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(45deg, var(--primary-blue), var(--light-blue));
+            border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+        }
+
+        .team-category:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-blue);
+        }
+
+        .team-category h4 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--primary-blue);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .team-category h4 i {
+            color: var(--light-blue);
+            font-size: 1.25rem;
+        }
+
+        .team-list {
+            list-style: none;
+        }
+
+        .team-list li {
+            padding: 0.75rem 0;
+            font-size: 1rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+            border-bottom: 1px solid var(--bg-tertiary);
+            transition: var(--transition-normal);
+        }
+
+        .team-list li:last-child {
+            border-bottom: none;
+        }
+
+        .team-list li:hover {
+            color: var(--primary-blue);
+            padding-right: 0.5rem;
+            transform: translateX(4px);
+        }
+
+        /* Fields Section */
+        .fields-section {
+            background: var(--bg-secondary);
+            padding: 4rem 0;
+        }
+
+        .field-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 3rem;
+            margin-bottom: 3rem;
+            box-shadow: var(--shadow-sm);
+            border: 2px solid var(--bg-tertiary);
+            transition: var(--transition-normal);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .field-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(45deg, var(--primary-blue), var(--light-blue));
+            border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+        }
+
+        .field-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-blue);
+        }
+
+        .field-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            color: var(--dark-blue);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .field-title i {
+            color: var(--dark-blue);
+            font-size: 1.5rem;
+        }
+
+        .status-badge {
+            background: linear-gradient(135deg, #10B981, #059669);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            box-shadow: var(--shadow-card);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .course-category {
+            background: rgba(30, 58, 138, 0.05);
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(30, 58, 138, 0.2);
+            transition: var(--transition-normal);
+        }
+
+        .course-category:hover {
+            background: rgba(30, 58, 138, 0.1);
+            transform: translateY(-2px);
+            border-color: var(--dark-blue);
+        }
+
+        .course-category h4 {
+            margin: 0 0 1.5rem 0;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--dark-blue);
+        }
+
+        .course-list {
+            list-style: none;
+        }
+
+        .course-list li {
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--light-gray);
+            transition: var(--transition-normal);
+        }
+
+        .course-list li:last-child {
+            border-bottom: none;
+        }
+
+        .course-list li:hover {
+            padding-right: 1rem;
+            background: rgba(30, 58, 138, 0.1);
+            margin: 0 -1rem;
+            padding-left: 1rem;
+            border-radius: 10px;
+            transform: translateX(4px);
+        }
+
+        .course-list a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition-normal);
+        }
+
+        .course-list a:hover {
+            color: var(--dark-blue);
+        }
+
+        /* Schools Section */
+        .schools-section {
+            background: var(--pure-white);
+        }
+
+        .schools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+        }
+
+        .school-card {
+            background: var(--beige-bg);
+            border-radius: var(--radius-large);
+            padding: 2.5rem;
+            box-shadow: var(--shadow-light);
+            border: 2px solid var(--pure-white);
+            transition: var(--transition-normal);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .school-card:hover {
+            border-color: var(--dark-blue);
+            box-shadow: var(--shadow-medium);
+            transform: translateY(-4px);
+        }
+
+        .school-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(45deg, var(--dark-blue), #3B82F6);
+        }
+
+        .school-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .school-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .school-info {
+            margin-bottom: 1rem;
+            font-size: 1rem;
+            color: var(--text-secondary);
+        }
+
+        .school-info strong {
+            color: var(--dark-blue);
+            font-weight: 600;
+        }
+
+        .majors-list {
+            list-style: none;
+            margin: 1rem 0;
+        }
+
+        .majors-list li {
+            padding: 0.5rem 0;
+            padding-right: 1.5rem;
+            position: relative;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .majors-list li:before {
+            content: "●";
+            color: var(--primary-color);
+            position: absolute;
+            right: 0;
+            font-size: 0.75rem;
+        }
+
+        /* Resources Section */
+        .resources-section {
+            background: var(--bg-secondary);
+        }
+
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 2rem;
+        }
+
+        .resource-category {
+            background: var(--beige-bg);
+            border-radius: var(--radius-large);
+            padding: 2.5rem;
+            box-shadow: var(--shadow-light);
+            border: 2px solid var(--pure-white);
+            transition: var(--transition-normal);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .resource-category:hover {
+            border-color: var(--dark-blue);
+            box-shadow: var(--shadow-medium);
+            transform: translateY(-4px);
+        }
+
+        .resource-category::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--secondary-gradient);
+        }
+
+        .resource-category:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .category-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--bg-tertiary);
+        }
+
+        .category-header i {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        .category-header h4 {
+            font-size: 1.25rem;
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        .resource-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .resource-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: var(--bg-secondary);
+            border-radius: var(--border-radius-xl);
+            transition: var(--transition-normal);
+            border: 1px solid var(--bg-tertiary);
+        }
+
+        .resource-item:hover {
+            background: var(--bg-tertiary);
+            transform: translateX(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .resource-item i {
+            font-size: 1.25rem;
+            color: var(--primary-color);
+            margin-top: 0.25rem;
+            min-width: 1.5rem;
+        }
+
+        .resource-info {
+            flex: 1;
+        }
+
+        .resource-info h5 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1rem;
+            color: var(--text-primary);
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .resource-info p {
+            margin: 0.5rem 0;
+            color: var(--text-muted);
+            font-size: 0.875rem;
+            line-height: 1.4;
+        }
+
+        .resource-info a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition-fast);
+            font-size: 0.875rem;
+        }
+
+        .resource-info a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Support Section */
+        .support-section {
+            background: var(--bg-primary);
+        }
+
+        .support-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .support-card {
+            background: var(--bg-primary);
+            border-radius: var(--border-radius-2xl);
+            padding: 2.5rem;
+            text-align: center;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--bg-tertiary);
+            transition: var(--transition-normal);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .support-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--primary-gradient);
+        }
+
+        .support-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .support-card h4 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+        }
+
+        .support-card h4 i {
+            color: var(--primary-color);
+        }
+
+        .support-card p {
+            margin-bottom: 1.5rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        .support-card a {
+            display: inline-block;
+            background: var(--primary-gradient);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--border-radius-lg);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition-normal);
+            box-shadow: var(--shadow-md);
+        }
+
+        .support-card a:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark-gradient);
+            color: white;
+            padding: 3rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            font-size: 1.125rem;
+            font-weight: 700;
+        }
+
+        .footer-section p {
+            margin-bottom: 0.75rem;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition-fast);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-color);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 1.5rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                padding: 1rem;
+                position: relative;
+            }
+
+            .header-main {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            .logo {
+                width: 6rem;
+                height: 6rem;
+                font-size: 2.5rem;
+            }
+
+            .header-text h1 {
+                font-size: 2rem;
+            }
+
+            .header-text p {
+                font-size: 1rem;
+            }
+
+            .hero {
+                padding: 4rem 0;
+            }
+
+            .hero h2 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.125rem;
+            }
+
+            .section {
+                padding: 3rem 0;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .field-title {
+                font-size: 1.5rem;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+
+            .schools-grid,
+            .team-grid,
+            .resources-grid,
+            .support-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .resource-item {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+        }
+
+        /* Loading Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* Scroll animations */
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .slide-in-left {
+            animation: slideInLeft 0.8s ease-out;
+        }
+
+        .slide-in-right {
+            animation: slideInRight 0.8s ease-out;
+        }
+
+        /* Parallax Effect for Hero */
+        .hero-parallax {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            animation: parallaxMove 20s linear infinite;
+            z-index: 1;
+        }
+
+        @keyframes parallaxMove {
+            0% { transform: translateY(0px); }
+            100% { transform: translateY(-60px); }
+        }
+
+        /* Dark Mode Styles */
+        body.dark-mode {
+            --bg-primary: #1E293B;
+            --bg-secondary: #334155;
+            --bg-tertiary: #475569;
+            --text-primary: #F1F5F9;
+            --text-secondary: #CBD5E1;
+            --text-muted: #94A3B8;
+            --white: #1E293B;
+        }
+
+        body.dark-mode .header {
+            background: var(--bg-secondary);
+            border-bottom-color: var(--primary-blue);
+        }
+
+        body.dark-mode .hero {
+            background: var(--bg-primary);
+        }
+
+        body.dark-mode .field-card,
+        body.dark-mode .school-card,
+        body.dark-mode .resource-category,
+        body.dark-mode .team-category,
+        body.dark-mode .support-card {
+            background: var(--bg-secondary);
+            border-color: var(--primary-blue);
+            color: var(--text-primary);
+        }
+
+        body.dark-mode .section {
+            background: var(--bg-primary);
+        }
+
+        body.dark-mode .section-title {
+            color: var(--text-primary);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="header-main">
+                <div class="header-text">
+                    <h1 style="color: var(--primary-blue);">فن‌آموز زرین</h1>
+                    <p style="color: var(--text-secondary);">استان فارس - مرکز تعالی آموزشی</p>
+                </div>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#team">تیم متخصصان</a>
+                <a href="#fields">رشته‌ها</a>
+                <a href="#schools">هنرستان‌ها</a>
+                <a href="#resources">منابع آموزشی</a>
+                <a href="#support">پشتیبانی</a>
+                <button id="darkModeToggle" style="background: var(--primary-blue); color: var(--white); border: none; padding: 0.5rem 1rem; border-radius: var(--radius-md); cursor: pointer; transition: var(--transition-fast); margin-right: 1rem; box-shadow: var(--shadow-md);">
+                    <i class="fas fa-adjust"></i>
+                </button>
+            </nav>
+            
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-header">
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <div class="logo" style="width: 3rem; height: 3rem; font-size: 1.25rem;">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div>
+                    <h3 style="color: var(--primary-color); margin: 0; font-size: 1.25rem;">فن‌آموز زرین</h3>
+                    <p style="color: var(--accent-color); margin: 0; font-size: 0.875rem;">منوی اصلی</p>
+                </div>
+            </div>
+            <button class="mobile-nav-close" onclick="toggleMobileMenu()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="mobile-nav-menu">
+            <div class="mobile-nav-item">
+                <a href="#team">
+                    <i class="fas fa-users"></i>
+                    تیم متخصصان
+                </a>
+            </div>
+            <div class="mobile-nav-item">
+                <a href="#fields">
+                    <i class="fas fa-code"></i>
+                    رشته‌های تخصصی
+                </a>
+            </div>
+            <div class="mobile-nav-item">
+                <a href="#schools">
+                    <i class="fas fa-school"></i>
+                    شبکه هنرستان‌ها
+                </a>
+            </div>
+            <div class="mobile-nav-item">
+                <a href="#resources">
+                    <i class="fas fa-book"></i>
+                    منابع آموزشی
+                </a>
+            </div>
+            <div class="mobile-nav-item">
+                <a href="#reports">
+                    <i class="fas fa-chart-bar"></i>
+                    گزارش‌های عملکرد
+                </a>
+            </div>
+            <div class="mobile-nav-item">
+                <a href="#support">
+                    <i class="fas fa-headset"></i>
+                    پشتیبانی
+                </a>
+            </div>
+            <div class="mobile-nav-item">
+                <a href="https://t.me/cszarindasht" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-telegram"></i>
+                    کانال تلگرام
+                </a>
+            </div>
+            <div class="mobile-nav-item">
+                <a href="https://wa.me/989372565994" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i>
+                    واتساپ
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-parallax"></div>
+        <div class="hero-content">
+            <div style="display: flex; align-items: center; justify-content: center; gap: 2rem; margin-bottom: 2rem;">
+                <div style="width: 120px; height: 120px; background: var(--pure-white); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 30px rgba(255,255,255,0.3);">
+                    <i class="fas fa-graduation-cap" style="font-size: 4rem; color: var(--dark-blue);"></i>
+                </div>
+            </div>
+            <h1 class="fade-in-up" style="font-size: 2.5rem; color: var(--primary-blue); margin-bottom: 1rem; font-weight: 600; line-height: 1.3;">گروه کامپیوتر شهرستان زرین‌دشت</h1>
+            <div style="background: var(--glass-bg); backdrop-filter: blur(10px); border-radius: 20px; padding: 2rem; margin: 2rem auto; max-width: 800px; border: 2px solid var(--primary-blue); box-shadow: var(--shadow-lg);">
+                <p class="fade-in-up" style="font-size: 1.2rem; color: var(--primary-blue); margin-bottom: 1rem; font-weight: 500;">✨ این سایت به همت اساتید و اعضای فرهیخته فن‌آموز زرین نوشته شده ✨</p>
+                <p class="fade-in-up" style="font-size: 1rem; color: var(--text-secondary); line-height: 1.6;">مخصوص دانش‌آموزان عزیز و گرامی مدارس استان فارس - زرین‌دشت<br>
+                جایی که علم و دانش با عشق و تعهد آمیخته می‌شود 🌟</p>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- Special Features Section -->
+    <section class="section" style="background: var(--bg-secondary); border-bottom: 2px solid var(--primary-blue);">
+        <div class="container">
+            <h3 class="section-title">ویژگی‌های خاص مورد نیاز دانش‌آموزان</h3>
+            <div class="resources-grid">
+                <div class="resource-category fade-in-up">
+                    <div class="category-header">
+                        <i class="fas fa-star"></i>
+                        <h4>ابزارهای ضروری برنامه‌نویسی</h4>
+                    </div>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <i class="fas fa-code"></i>
+                            <div class="resource-info">
+                                <h5>Visual Studio Code</h5>
+                                <p>محیط توسعه رایگان مایکروسافت با پشتیبانی کامل</p>
+                                <a href="https://code.visualstudio.com" target="_blank" rel="noopener noreferrer">دانلود رسمی</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-database"></i>
+                            <div class="resource-info">
+                                <h5>XAMPP</h5>
+                                <p>سرور محلی Apache, MySQL, PHP برای تست پروژه‌ها</p>
+                                <a href="https://www.apachefriends.org" target="_blank" rel="noopener noreferrer">دانلود رسمی</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fab fa-git-alt"></i>
+                            <div class="resource-info">
+                                <h5>Git & GitHub Desktop</h5>
+                                <p>کنترل نسخه و مدیریت پروژه‌های گروهی</p>
+                                <a href="https://desktop.github.com" target="_blank" rel="noopener noreferrer">دانلود GitHub Desktop</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resource-category fade-in-up">
+                    <div class="category-header">
+                        <i class="fas fa-palette"></i>
+                        <h4>نرم‌افزارهای طراحی حرفه‌ای</h4>
+                    </div>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <i class="fab fa-figma"></i>
+                            <div class="resource-info">
+                                <h5>Figma</h5>
+                                <p>طراحی UI/UX آنلاین و همکاری تیمی</p>
+                                <a href="https://figma.com" target="_blank" rel="noopener noreferrer">استفاده آنلاین</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-paint-brush"></i>
+                            <div class="resource-info">
+                                <h5>Canva Pro</h5>
+                                <p>طراحی گرافیک آسان با قالب‌های آماده</p>
+                                <a href="https://canva.com" target="_blank" rel="noopener noreferrer">شروع طراحی</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-image"></i>
+                            <div class="resource-info">
+                                <h5>GIMP</h5>
+                                <p>ویرایش تصاویر رایگان و قدرتمند</p>
+                                <a href="https://gimp.org" target="_blank" rel="noopener noreferrer">دانلود رایگان</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resource-category fade-in-up">
+                    <div class="category-header">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4>پلتفرم‌های یادگیری آنلاین</h4>
+                    </div>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <i class="fab fa-youtube"></i>
+                            <div class="resource-info">
+                                <h5>فری کد کمپ فارسی</h5>
+                                <p>آموزش‌های رایگان برنامه‌نویسی به زبان فارسی</p>
+                                <a href="https://freecodecamp.org" target="_blank" rel="noopener noreferrer">شروع یادگیری</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-laptop-code"></i>
+                            <div class="resource-info">
+                                <h5>کدکدمی</h5>
+                                <p>دوره‌های تعاملی برنامه‌نویسی با تمرین عملی</p>
+                                <a href="https://codecademy.com" target="_blank" rel="noopener noreferrer">ثبت نام</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-certificate"></i>
+                            <div class="resource-info">
+                                <h5>کورسرا</h5>
+                                <p>دوره‌های دانشگاهی با گواهینامه معتبر</p>
+                                <a href="https://coursera.org" target="_blank" rel="noopener noreferrer">مشاهده دوره‌ها</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section - Moved to top -->
+    <section id="team" class="section team-section">
+        <div class="container">
+            <h3 class="section-title">تیم متخصصان فن‌آموز زرین</h3>
+            <div class="team-grid">
+                <div class="team-category slide-in-left">
+                    <h4><i class="fas fa-user-tie"></i> کارشناسان ارشد</h4>
+                    <ul class="team-list">
+                        <li>محمدامین ابراهیمی - کارشناس فنی حرفه‌ای و کاردانش</li>
+                        <li>حمید رضایی - کارشناس آموزش و توسعه</li>
+                    </ul>
+                </div>
+
+                <div class="team-category slide-in-right">
+                    <h4><i class="fas fa-user-shield"></i> مدیریت اجرایی</h4>
+                    <ul class="team-list">
+                        <li>فاطمه معتمد - سرگروه و مدیر اجرایی فن‌آموز زرین</li>
+                    </ul>
+                </div>
+
+                <div class="team-category slide-in-left">
+                    <h4><i class="fas fa-chalkboard-teacher"></i> هیئت علمی و هنرآموزان</h4>
+                    <ul class="team-list">
+                        <li>شهره پورغلام - استاد برنامه‌نویسی وب</li>
+                        <li>عبدالمحسن راستی - متخصص توسعه نرم‌افزار</li>
+                        <li>فاطمه معتمد - استاد طراحی رابط کاربری</li>
+                        <li>اسما گل نژاد - متخصص محتوای دیجیتال</li>
+                        <li>فاطمه رحمانی - استاد گرافیک و ملتی‌مدیا</li>
+                        <li>زینت راستگو - متخصص سیستم‌های آموزشی</li>
+                        <li>فرج نظری - استاد فناوری‌های نوین</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fields Section -->
+    <section id="fields" class="section fields-section">
+        <div class="container">
+            <h3 class="section-title">رشته‌های تخصصی فعال</h3>
+            
+            <!-- Field 1 -->
+            <div class="field-card fade-in-up">
+                <div class="field-title">
+                    <i class="fas fa-code"></i>
+                    <span>تولید‌کننده و توسعه‌دهنده پایگاه‌های اینترنتی</span>
+                    <span class="status-badge">فعال</span>
+                </div>
+                
+                <div class="course-category">
+                    <h4>استاندارد رشته و چارچوب آموزشی</h4>
+                    <ul class="course-list">
+                        <li><a href="web_12_PhpMysql.pdf" target="_blank">استاندارد رشته تولید‌کننده و توسعه‌دهنده پایگاه‌های اینترنتی</a></li>
+                    </ul>
+                </div>
+
+                <div class="course-category">
+                    <h4>دوره پایه دهم - مبانی فناوری</h4>
+                    <ul class="course-list">
+                        <li><a href="10-eCitizen.pdf" target="_blank">مهارت‌های شهروند الکترونیک</a></li>
+                        <li><a href="10-ComUser.pdf" target="_blank">کاربری پیشرفته رایانه</a></li>
+                        <li><a href="10-OfficeAutoUser.pdf" target="_blank">سیستم‌های اتوماسیون اداری</a></li>
+                    </ul>
+                </div>
+
+                <div class="course-category">
+                    <h4>دوره یازدهم - توسعه وب</h4>
+                    <ul class="course-list">
+                        <li><a href="web_11_WebDesign.pdf" target="_blank">طراحی و توسعه پایگاه‌های اینترنتی</a></li>
+                    </ul>
+                </div>
+
+                <div class="course-category">
+                    <h4>دوره دوازدهم - تخصصی پیشرفته</h4>
+                    <ul class="course-list">
+                        <li><a href="web_12_PhpMysql.pdf" target="_blank">توسعه پویا با PHP و MySQL</a></li>
+                        <li><a href="web_12_wordpress.pdf" target="_blank">سیستم‌های مدیریت محتوا با WordPress</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Field 2 -->
+            <div class="field-card fade-in-up">
+                <div class="field-title">
+                    <i class="fas fa-laptop"></i>
+                    <span>تولید محتوای آموزشی الکترونیکی</span>
+                    <span class="status-badge">فعال</span>
+                </div>
+                
+                <div class="course-category">
+                    <h4>استاندارد رشته و چارچوب آموزشی</h4>
+                    <ul class="course-list">
+                        <li><a href="eContentEdu_SdandardAmozesh.pdf" target="_blank">استاندارد رشته تولید محتوای آموزشی الکترونیکی</a></li>
+                    </ul>
+                </div>
+
+                <div class="course-category">
+                    <h4>دوره پایه دهم - مبانی دیجیتال</h4>
+                    <ul class="course-list">
+                        <li><a href="10-eCitizen.pdf" target="_blank">مهارت‌های شهروند الکترونیک</a></li>
+                        <li><a href="10-ComUser.pdf" target="_blank">کاربری پیشرفته رایانه</a></li>
+                        <li><a href="10-OfficeAutoUser.pdf" target="_blank">سیستم‌های اتوماسیون اداری</a></li>
+                    </ul>
+                </div>
+
+                <div class="course-category">
+                    <h4>دوره یازدهم - تولید محتوا</h4>
+                    <ul class="course-list">
+                        <li><a href="eContentEdu_11_PublicEContentMaker.pdf" target="_blank">تولید محتوای الکترونیکی عمومی</a></li>
+                    </ul>
+                </div>
+
+                <div class="course-category">
+                    <h4>دوره دوازدهم - تخصصی پیشرفته</h4>
+                    <ul class="course-list">
+                        <li><a href="eContentEdu_12_UserGraphicEcontent.pdf" target="_blank">طراحی گرافیکی محتوای آموزشی</a></li>
+                        <li><a href="eContentEdu_12_eContentMakerForEducation.pdf" target="_blank">سیستم‌های آموزش الکترونیکی</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schools Section -->
+    <section id="schools" class="section schools-section">
+        <div class="container">
+            <h3 class="section-title">شبکه هنرستان‌های شهرستان</h3>
+            <div class="schools-grid">
+                <div class="school-card slide-in-left">
+                    <h4 class="school-name">هنرستان زینب کبری</h4>
+                    <div class="school-info">
+                        <strong>رشته‌های تخصصی:</strong>
+                        <ul class="majors-list">
+                            <li>تولید کننده و توسعه دهنده پایگاه‌های اینترنتی (کاردانش)</li>
+                            <li>تولید کننده محتوای آموزشی الکترونیکی (کاردانش)</li>
+                            <li>طراحی و خیاطی لباس شب و عروس (کاردانش)</li>
+                        </ul>
+                    </div>
+                    <div class="school-info">
+                        <strong>مدیر اجرایی:</strong> فاطمه بروانیا
+                    </div>
+                    <div class="school-info">
+                        <strong>تماس مستقیم:</strong> ۰۷۱۵۳۷۲۴۸۹۵
+                    </div>
+                </div>
+
+                <div class="school-card slide-in-right">
+                    <h4 class="school-name">هنرستان والفجر</h4>
+                    <div class="school-info">
+                        <strong>رشته‌های تخصصی:</strong>
+                        <ul class="majors-list">
+                            <li>تولید کننده محتوای آموزشی الکترونیکی (کاردانش)</li>
+                            <li>حسابداری و مالی (فنی و حرفه‌ای)</li>
+                        </ul>
+                    </div>
+                    <div class="school-info">
+                        <strong>مدیر اجرایی:</strong> زهرا پوررستمی
+                    </div>
+                    <div class="school-info">
+                        <strong>تماس مستقیم:</strong> ۰۷۱۵۳۷۴۳۵۷۸
+                    </div>
+                </div>
+
+                <div class="school-card slide-in-left">
+                    <h4 class="school-name">هنرستان شهید پاکیزه خو</h4>
+                    <div class="school-info">
+                        <strong>رشته‌های تخصصی:</strong>
+                        <ul class="majors-list">
+                            <li>تولید کننده محتوای آموزشی الکترونیکی (کاردانش)</li>
+                        </ul>
+                    </div>
+                    <div class="school-info">
+                        <strong>مدیر اجرایی:</strong> فاطمه تروال
+                    </div>
+                    <div class="school-info">
+                        <strong>تماس مستقیم:</strong> ۰۹۱۷۹۳۳۴۹۴۳
+                    </div>
+                </div>
+
+                <div class="school-card slide-in-right">
+                    <h4 class="school-name">هنرستان شهید باهنر</h4>
+                    <div class="school-info">
+                        <strong>رشته‌های تخصصی:</strong>
+                        <ul class="majors-list">
+                            <li>تولید کننده و توسعه دهنده پایگاه‌های اینترنتی (کاردانش)</li>
+                        </ul>
+                    </div>
+                    <div class="school-info">
+                        <strong>مدیر اجرایی:</strong> عباس امیری
+                    </div>
+                    <div class="school-info">
+                        <strong>تماس مستقیم:</strong> ۰۷۱۵۳۷۲۳۰۰۷
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="section resources-section">
+        <div class="container">
+            <h3 class="section-title">مرکز منابع آموزشی پیشرفته</h3>
+            
+            <div class="resources-grid">
+                <!-- Kardanesh Books -->
+                <div class="resource-category fade-in-up">
+                    <div class="category-header">
+                        <i class="fas fa-book"></i>
+                        <h4>کتابخانه کاردانش</h4>
+                    </div>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <div class="resource-info">
+                                <h5>نرم افزار اداری پیشرفته</h5>
+                                <p>Microsoft Access - OneNote - ابزارهای بهره‌وری</p>
+                                <a href="https://www.chap.sch.ir/books/1401-1402/693/C311253_0.pdf" target="_blank" rel="noopener noreferrer">دانلود منبع</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-download"></i>
+                            <div class="resource-info">
+                                <h5>Microsoft OneNote</h5>
+                                <p>نسخه رسمی و اصلی از مایکروسافت</p>
+                                <a href="https://www.microsoft.com/en-us/microsoft-365/onenote/download-windows" target="_blank" rel="noopener noreferrer">دانلود رسمی</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <div class="resource-info">
+                                <h5>بسته‌های نرم‌افزاری تخصصی</h5>
+                                <p>Excel پیشرفته - PowerPoint حرفه‌ای</p>
+                                <a href="https://www.chap.sch.ir/books/1401-1402/693/C311254.pdf" target="_blank" rel="noopener noreferrer">دانلود منبع</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <div class="resource-info">
+                                <h5>فناوری اطلاعات و ارتباطات</h5>
+                                <p>مبانی ICT و کاربردهای نوین</p>
+                                <a href="https://www.chap.sch.ir/books/1401-1402/693/C311255.pdf" target="_blank" rel="noopener noreferrer">دانلود منبع</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <div class="resource-info">
+                                <h5>تولید محتوای الکترونیکی - جلد اول</h5>
+                                <p>مبانی و اصول تولید محتوای دیجیتال</p>
+                                <a href="https://www.chap.sch.ir/books/1401-1402/693/C311253_0.pdf" target="_blank" rel="noopener noreferrer">دانلود منبع</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <div class="resource-info">
+                                <h5>تولید محتوای الکترونیکی - جلد دوم</h5>
+                                <p>تکنیک‌های پیشرفته و ابزارهای حرفه‌ای</p>
+                                <a href="https://www.chap.sch.ir/books/1401-1402/693/C311254.pdf" target="_blank" rel="noopener noreferrer">دانلود منبع</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Materials -->
+                <div class="resource-category fade-in-up">
+                    <div class="category-header">
+                        <i class="fas fa-file-alt"></i>
+                        <h4>مجموعه جزوات تخصصی</h4>
+                    </div>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <div class="resource-info">
+                                <h5>Adobe Animate پیشرفته</h5>
+                                <p>انیمیشن و تعامل در محیط وب</p>
+                                <a href="https://www.chap.sch.ir/sites/default/files/lbooks/1402-1403/598/C210290.pdf" target="_blank" rel="noopener noreferrer">دانلود جزوه</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <div class="resource-info">
+                                <h5>Adobe Premiere Pro</h5>
+                                <p>ویرایش ویدیو و پست‌پروداکشن</p>
+                                <a href="https://www.chap.sch.ir/sites/default/files/lbooks/1402-1403/598/C210291.pdf" target="_blank" rel="noopener noreferrer">دانلود جزوه</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-globe"></i>
+                            <div class="resource-info">
+                                <h5>WordPress Development</h5>
+                                <p>مستندات رسمی توسعه قالب و افزونه</p>
+                                <a href="https://wordpress.org/support/article/creating-a-wordpress-theme/" target="_blank" rel="noopener noreferrer">مراجعه به مستندات</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-globe"></i>
+                            <div class="resource-info">
+                                <h5>Microsoft Excel 2019</h5>
+                                <p>راهنمای کامل و مستندات رسمی</p>
+                                <a href="https://support.microsoft.com/en-us/office/excel-help-and-learning-9bc05390-5e5a-4a5a-8e7a-5e3f5b5b5b5b" target="_blank" rel="noopener noreferrer">مراجعه به مایکروسافت</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <div class="resource-info">
+                                <h5>بسته جامع تولید محتوا</h5>
+                                <p>ابزارها و تکنیک‌های مدرن</p>
+                                <a href="https://www.chap.sch.ir/sites/default/files/lbooks/1402-1403/598/C210290.pdf" target="_blank" rel="noopener noreferrer">دانلود بسته</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-globe"></i>
+                            <div class="resource-info">
+                                <h5>Adobe Captivate 2019</h5>
+                                <p>مستندات رسمی آموزش تعاملی</p>
+                                <a href="https://www.adobe.com/products/captivate.html" target="_blank" rel="noopener noreferrer">مراجعه به ادوبی</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Official Sites -->
+                <div class="resource-category fade-in-up">
+                    <div class="category-header">
+                        <i class="fas fa-university"></i>
+                        <h4>مراجع رسمی آموزشی</h4>
+                    </div>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <i class="fas fa-globe"></i>
+                            <div class="resource-info">
+                                <h5>دفتر تالیف و چاپ کتب درسی</h5>
+                                <p>مرجع رسمی منابع آموزشی کشور</p>
+                                <a href="https://chap.sch.ir" target="_blank" rel="noopener noreferrer">ورود به سایت</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Useful Sites -->
+                <div class="resource-category fade-in-up">
+                    <div class="category-header">
+                        <i class="fas fa-link"></i>
+                        <h4>پلتفرم‌های آموزشی</h4>
+                    </div>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <i class="fas fa-desktop"></i>
+                            <div class="resource-info">
+                                <h5>دبیرخانه راهبری کامپیوتر زنجان</h5>
+                                <p>منابع تخصصی و تجربیات عملی</p>
+                                <a href="https://zncd.ir" target="_blank" rel="noopener noreferrer">مراجعه به سایت</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-download"></i>
+                            <div class="resource-info">
+                                <h5>سافت گذر</h5>
+                                <p>مرکز دانلود نرم‌افزارهای تخصصی</p>
+                                <a href="https://www.softgozar.com" target="_blank" rel="noopener noreferrer">مراجعه به سایت</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-play-circle"></i>
+                            <div class="resource-info">
+                                <h5>آپارات</h5>
+                                <p>ویدیوهای آموزشی فارسی</p>
+                                <a href="https://www.aparat.com" target="_blank" rel="noopener noreferrer">مراجعه به سایت</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fab fa-youtube"></i>
+                            <div class="resource-info">
+                                <h5>YouTube Education</h5>
+                                <p>آموزش‌های بین‌المللی و تخصصی</p>
+                                <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">مراجعه به سایت</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MyMedu -->
+                <div class="resource-category fade-in-up">
+                    <div class="category-header">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4>پلتفرم مای مدیو</h4>
+                    </div>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <div class="resource-info">
+                                <h5>مای مدیو</h5>
+                                <p>سیستم یادگیری هوشمند و تعاملی</p>
+                                <a href="https://mymedu.ir" target="_blank" rel="noopener noreferrer">ورود به پلتفرم</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Tools -->
+                <div class="resource-category fade-in-up">
+                    <div class="category-header">
+                        <i class="fas fa-robot"></i>
+                        <h4>ابزارهای هوش مصنوعی</h4>
+                    </div>
+                    <div class="resource-list">
+                        <!-- General AI -->
+                        <div class="resource-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <div class="resource-info">
+                                <h5>Gemini Nano</h5>
+                                <p>مدل سبک گوگل برای متن، تصویر و خلاصه آفلاین</p>
+                                <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <!-- Image Generation -->
+                        <div class="resource-item">
+                            <i class="fas fa-image"></i>
+                            <div class="resource-info">
+                                <h5>Nano Banana (Krea.ai)</h5>
+                                <p>ویرایش تصویر با Gemini 2.5 Flash</p>
+                                <a href="https://krea.ai/apps/edit/nano-banana-edit" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <!-- Coding AI -->
+                        <div class="resource-item">
+                            <i class="fas fa-code"></i>
+                            <div class="resource-info">
+                                <h5>GitHub Copilot</h5>
+                                <p>پیشنهاد کد واقعی‌زمان در VS Code</p>
+                                <a href="https://github.com/features/copilot" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-code"></i>
+                            <div class="resource-info">
+                                <h5>Cursor IDE</h5>
+                                <p>محیط توسعه با AI برای کدنویسی سریع</p>
+                                <a href="https://cursor.sh" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-code"></i>
+                            <div class="resource-info">
+                                <h5>Windsurf</h5>
+                                <p>IDE بومی AI برای توسعه سریع</p>
+                                <a href="https://windsurf.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-code"></i>
+                            <div class="resource-info">
+                                <h5>Claude Code</h5>
+                                <p>استدلال پیچیده برای پروژه‌های بزرگ</p>
+                                <a href="https://claude.ai" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-code"></i>
+                            <div class="resource-info">
+                                <h5>Tabnine</h5>
+                                <p>تکمیل کد امن با پشتیبانی ۳۰+ زبان</p>
+                                <a href="https://tabnine.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-cloud"></i>
+                            <div class="resource-info">
+                                <h5>Amazon Q Developer</h5>
+                                <p>ابزار AWS برای دیباگ و کد ابری</p>
+                                <a href="https://aws.amazon.com/q/developer" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-terminal"></i>
+                            <div class="resource-info">
+                                <h5>Aider</h5>
+                                <p>ابزار خط‌فرمانی برای ویرایش کد با AI</p>
+                                <a href="https://aider.chat" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-edit"></i>
+                            <div class="resource-info">
+                                <h5>Zed Editor</h5>
+                                <p>ویرایشگر سریع با ادغام AI</p>
+                                <a href="https://zed.dev" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-bolt"></i>
+                            <div class="resource-info">
+                                <h5>Bolt</h5>
+                                <p>تولید اپ کامل از پرامپت‌های ساده</p>
+                                <a href="https://bolt.new" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-laptop-code"></i>
+                            <div class="resource-info">
+                                <h5>Replit</h5>
+                                <p>محیط آنلاین کدنویسی با AI</p>
+                                <a href="https://replit.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <!-- Image Generation AI -->
+                        <div class="resource-item">
+                            <i class="fas fa-palette"></i>
+                            <div class="resource-info">
+                                <h5>Midjourney</h5>
+                                <p>تولید تصاویر هنری با کیفیت بالا</p>
+                                <a href="https://midjourney.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-image"></i>
+                            <div class="resource-info">
+                                <h5>DALL-E 3</h5>
+                                <p>ژنراتور OpenAI برای تصاویر واقع‌گرایانه</p>
+                                <a href="https://openai.com/dall-e" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-image"></i>
+                            <div class="resource-info">
+                                <h5>Stable Diffusion</h5>
+                                <p>مدل متن‌باز برای تولید و ویرایش تصاویر</p>
+                                <a href="https://stability.ai" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fab fa-google"></i>
+                            <div class="resource-info">
+                                <h5>ImageFX (Google)</h5>
+                                <p>ابزار گوگل برای تصاویر واقعی و سریع</p>
+                                <a href="https://aitestkitchen.withgoogle.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-font"></i>
+                            <div class="resource-info">
+                                <h5>Ideogram</h5>
+                                <p>تولید لوگو و پوستر با تمرکز روی متن</p>
+                                <a href="https://ideogram.ai" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-paint-brush"></i>
+                            <div class="resource-info">
+                                <h5>LeonardoAI</h5>
+                                <p>تولید هنر سفارشی با مدل‌های متنوع</p>
+                                <a href="https://leonardo.ai" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-magic"></i>
+                            <div class="resource-info">
+                                <h5>Reve</h5>
+                                <p>ژنراتور سریع با ویرایش پیشرفته</p>
+                                <a href="https://reve.art" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-camera"></i>
+                            <div class="resource-info">
+                                <h5>Shutterstock AI</h5>
+                                <p>تصاویر استوک با AI، ادغام حرفه‌ای</p>
+                                <a href="https://shutterstock.com/ai-image-generator" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fab fa-adobe"></i>
+                            <div class="resource-info">
+                                <h5>Adobe Firefly</h5>
+                                <p>ادغام با فتوشاپ برای ویرایش حرفه‌ای</p>
+                                <a href="https://firefly.adobe.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-search"></i>
+                            <div class="resource-info">
+                                <h5>Grok Image Gen</h5>
+                                <p>تولید تصاویر با جستجوی واقعی‌زمان (xAI)</p>
+                                <a href="https://grok.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <!-- Content Generation -->
+                        <div class="resource-item">
+                            <i class="fas fa-pen-fancy"></i>
+                            <div class="resource-info">
+                                <h5>Jasper</h5>
+                                <p>محتوای بازاریابی و بلاگ با SEO</p>
+                                <a href="https://jasper.ai" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-copy"></i>
+                            <div class="resource-info">
+                                <h5>Copy.ai</h5>
+                                <p>کپی، ایمیل و پست‌های اجتماعی سریع</p>
+                                <a href="https://copy.ai" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-edit"></i>
+                            <div class="resource-info">
+                                <h5>Rytr</h5>
+                                <p>محتوای ساختاریافته با هدایت AI</p>
+                                <a href="https://rytr.me" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-palette"></i>
+                            <div class="resource-info">
+                                <h5>Canva Magic Studio</h5>
+                                <p>طراحی گرافیکی، ویدیو و متن با AI</p>
+                                <a href="https://canva.com/magic-studio" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-video"></i>
+                            <div class="resource-info">
+                                <h5>Descript</h5>
+                                <p>ویرایش ویدیو/پادکست با متن و تولید صدا</p>
+                                <a href="https://descript.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-user-circle"></i>
+                            <div class="resource-info">
+                                <h5>Synthesia</h5>
+                                <p>ویدیوهای آموزشی با آواتارهای AI</p>
+                                <a href="https://synthesia.io" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-mouse-pointer"></i>
+                            <div class="resource-info">
+                                <h5>GravityWrite</h5>
+                                <p>بلاگ و لندینگ پیج با یک‌کلیک</p>
+                                <a href="https://gravitywrite.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-search"></i>
+                            <div class="resource-info">
+                                <h5>Writesonic</h5>
+                                <p>ابزار SEO برای محتوای بلند</p>
+                                <a href="https://writesonic.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-play-circle"></i>
+                            <div class="resource-info">
+                                <h5>Lumen5</h5>
+                                <p>تبدیل متن به ویدیوهای اجتماعی</p>
+                                <a href="https://lumen5.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-chart-line"></i>
+                            <div class="resource-info">
+                                <h5>Surfer SEO</h5>
+                                <p>بهینه‌سازی محتوا برای گوگل</p>
+                                <a href="https://surferseo.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <!-- Language Learning AI -->
+                        <div class="resource-item">
+                            <i class="fas fa-comments"></i>
+                            <div class="resource-info">
+                                <h5>Langua</h5>
+                                <p>معلم AI برای مکالمه و فیدبک واقعی‌زمان</p>
+                                <a href="https://languatalk.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-globe"></i>
+                            <div class="resource-info">
+                                <h5>Univerbal</h5>
+                                <p>اپ مکالمه با AI برای انگلیسی</p>
+                                <a href="https://univerbal.app" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-gamepad"></i>
+                            <div class="resource-info">
+                                <h5>Duolingo</h5>
+                                <p>درس‌های بازی‌وار با AI (۱۴۸ دوره)</p>
+                                <a href="https://duolingo.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-microphone"></i>
+                            <div class="resource-info">
+                                <h5>Gliglish</h5>
+                                <p>تمرین speaking در سناریوهای واقعی</p>
+                                <a href="https://gliglish.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-volume-up"></i>
+                            <div class="resource-info">
+                                <h5>TalkTutor AI</h5>
+                                <p>فیدبک صوتی برای تلفظ و گرامر</p>
+                                <a href="https://talktutor.ai" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-clock"></i>
+                            <div class="resource-info">
+                                <h5>Just Learn</h5>
+                                <p>پلتفرم ۲۴/۷ برای ۱۵+ زبان</p>
+                                <a href="https://justlearn.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-comment-dots"></i>
+                            <div class="resource-info">
+                                <h5>ChatGPT Voice</h5>
+                                <p>تمرین مکالمه با GPT-4o، رایگان</p>
+                                <a href="https://chat.openai.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-bullhorn"></i>
+                            <div class="resource-info">
+                                <h5>Elsa Speak</h5>
+                                <p>تمرکز روی تلفظ با AI</p>
+                                <a href="https://elsaspeak.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-book-open"></i>
+                            <div class="resource-info">
+                                <h5>Babbel</h5>
+                                <p>درس‌های تعاملی برای مبتدیان</p>
+                                <a href="https://babbel.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+
+                        <div class="resource-item">
+                            <i class="fas fa-brain"></i>
+                            <div class="resource-info">
+                                <h5>Memrise</h5>
+                                <p>فلش‌کارت‌های AI برای واژگان</p>
+                                <a href="https://memrise.com" target="_blank" rel="noopener noreferrer">دسترسی</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Blog Section -->
+    <section class="section" style="background: var(--white); padding: 4rem 0;">
+        <div class="container">
+            <h3 class="section-title">بلاگ حرفه‌ای فن‌آموز زرین</h3>
+            <div class="blog-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem; margin-bottom: 4rem;">
+                <article class="blog-card" style="background: var(--bg-secondary); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); border: 2px solid var(--primary-blue); transition: var(--transition-normal);">
+                    <div style="background: var(--primary-blue); padding: 2rem; text-align: center;">
+                        <i class="fas fa-code" style="font-size: 3rem; color: var(--white); margin-bottom: 1rem;"></i>
+                        <h4 style="color: var(--white); font-size: 1.3rem; font-weight: 600; margin: 0; font-family: 'Vazirmatn', sans-serif;">چگونه برنامه‌نویس حرفه‌ای شویم</h4>
+                    </div>
+                    <div style="padding: 2rem;">
+                        <div id="article1-preview">
+                            <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.6;">راهنمای کامل برای ورود به دنیای برنامه‌نویسی، انتخاب زبان مناسب، یادگیری مفاهیم پایه و کسب مهارت‌های مورد نیاز بازار کار. از صفر تا استخدام!</p>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; font-size: 0.9rem; color: var(--text-muted);">
+                                <span><i class="fas fa-user" style="margin-left: 0.5rem;"></i>رعنا پرموزه</span>
+                                <span><i class="fas fa-eye" style="margin-left: 0.5rem;"></i>۱,۲۴۵ بازدید</span>
+                            </div>
+                            <button onclick="showFullArticle('article1')" style="width: 100%; background: var(--dark-blue); color: white; border: none; padding: 0.75rem; border-radius: var(--radius-medium); font-weight: 600; cursor: pointer; transition: var(--transition-fast);">ادامه مطلب</button>
+                        </div>
+                        <div id="article1-full" style="display: none;">
+                            <div style="text-align: right; line-height: 1.8; color: var(--text-primary);">
+                                <h5 style="color: var(--dark-blue); margin-bottom: 1rem;">🎯 مسیر کامل برنامه‌نویسی حرفه‌ای</h5>
+                                <p style="margin-bottom: 1rem;"><strong>گام اول: انتخاب زبان برنامه‌نویسی</strong><br>
+                                برای شروع، Python یا JavaScript را انتخاب کنید. Python برای مبتدیان آسان‌تر است و JavaScript برای توسعه وب ضروری.</p>
+                                
+                                <p style="margin-bottom: 1rem;"><strong>گام دوم: یادگیری مفاهیم پایه</strong><br>
+                                متغیرها، حلقه‌ها، شرط‌ها، توابع و ساختار داده‌ها را به خوبی یاد بگیرید. این‌ها پایه همه چیز هستند.</p>
+                                
+                                <p style="margin-bottom: 1rem;"><strong>گام سوم: پروژه‌های عملی</strong><br>
+                                حداقل ۱۰ پروژه کوچک بسازید. از ماشین حساب ساده تا وبسایت کامل.</p>
+                                
+                                <p style="margin-bottom: 1rem;"><strong>گام چهارم: یادگیری فریمورک‌ها</strong><br>
+                                برای وب: React یا Vue.js<br>
+                                برای موبایل: React Native یا Flutter<br>
+                                برای بک‌اند: Node.js یا Django</p>
+                                
+                                <p style="margin-bottom: 1rem;"><strong>نکات مهم برای موفقیت:</strong><br>
+                                ✅ روزانه حداقل ۲ ساعت تمرین کنید<br>
+                                ✅ در گیت‌هاب پروژه‌هایتان را آپلود کنید<br>
+                                ✅ در انجمن‌های برنامه‌نویسی فعال باشید<br>
+                                ✅ از منابع معتبر مثل freeCodeCamp استفاده کنید</p>
+                                
+                                <div style="background: var(--light-gray); padding: 1rem; border-radius: 10px; margin: 1rem 0;">
+                                    <strong>💡 توصیه ویژه:</strong> در فن‌آموز زرین ما دوره‌های عملی PHP و MySQL داریم که مستقیماً به بازار کار متصل می‌شوند!
+                                </div>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin: 1.5rem 0; font-size: 0.9rem; color: var(--text-muted);">
+                                <span><i class="fas fa-user" style="margin-left: 0.5rem;"></i>رعنا پرموزه</span>
+                                <span><i class="fas fa-eye" style="margin-left: 0.5rem;"></i>۱,۲۴۵ بازدید</span>
+                            </div>
+                            <button onclick="hideFullArticle('article1')" style="width: 100%; background: var(--text-muted); color: white; border: none; padding: 0.75rem; border-radius: var(--radius-medium); font-weight: 600; cursor: pointer; transition: var(--transition-fast);">بستن مطلب</button>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="blog-card" style="background: var(--bg-secondary); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); border: 2px solid var(--primary-blue); transition: var(--transition-normal);">
+                    <div style="background: var(--primary-blue); padding: 2rem; text-align: center;">
+                        <i class="fas fa-tools" style="font-size: 3rem; color: var(--white); margin-bottom: 1rem;"></i>
+                        <h4 style="color: var(--white); font-size: 1.3rem; font-weight: 600; margin: 0; font-family: 'Vazirmatn', sans-serif;">ابزارهای ضروری تولید محتوا ۲۰۲۵</h4>
+                    </div>
+                    <div style="padding: 2rem;">
+                        <div id="article2-preview">
+                            <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.6;">معرفی جدیدترین ابزارهای هوش مصنوعی، نرم‌افزارهای طراحی، پلتفرم‌های ویرایش ویدیو و تکنیک‌های مدرن تولید محتوای دیجیتال</p>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; font-size: 0.9rem; color: var(--text-muted);">
+                                <span><i class="fas fa-user" style="margin-left: 0.5rem;"></i>رعنا پرموزه</span>
+                                <span><i class="fas fa-eye" style="margin-left: 0.5rem;"></i>۹۸۹ بازدید</span>
+                            </div>
+                            <button onclick="showFullArticle('article2')" style="width: 100%; background: var(--dark-blue); color: white; border: none; padding: 0.75rem; border-radius: var(--radius-medium); font-weight: 600; cursor: pointer; transition: var(--transition-fast);">ادامه مطلب</button>
+                        </div>
+                        <div id="article2-full" style="display: none;">
+                            <div style="text-align: right; line-height: 1.8; color: var(--text-primary);">
+                                <h5 style="color: var(--dark-blue); margin-bottom: 1rem;">🛠️ ابزارهای قدرتمند ۲۰۲۵</h5>
+                                
+                                <p style="margin-bottom: 1rem;"><strong>🤖 ابزارهای هوش مصنوعی:</strong><br>
+                                • ChatGPT-4: برای نوشتن متن و کد<br>
+                                • Midjourney: تولید تصاویر حرفه‌ای<br>
+                                • Claude: تحلیل و خلاصه‌سازی<br>
+                                • Gemini: جستجو و تحقیق پیشرفته</p>
+                                
+                                <p style="margin-bottom: 1rem;"><strong>🎨 نرم‌افزارهای طراحی:</strong><br>
+                                • Adobe Creative Suite (Photoshop, Illustrator, Premiere)<br>
+                                • Figma: طراحی UI/UX<br>
+                                • Canva Pro: طراحی سریع<br>
+                                • DaVinci Resolve: ویرایش ویدیو رایگان</p>
+                                
+                                <p style="margin-bottom: 1rem;"><strong>📱 پلتفرم‌های آنلاین:</strong><br>
+                                • Notion: مدیریت پروژه<br>
+                                • Trello: سازماندهی کارها<br>
+                                • GitHub: نگهداری کدها<br>
+                                • Behance: نمایش پورتفولیو</p>
+                                
+                                <p style="margin-bottom: 1rem;"><strong>🎬 ابزارهای ویدیو:</strong><br>
+                                • OBS Studio: ضبط صفحه<br>
+                                • Loom: ویدیوهای آموزشی سریع<br>
+                                • Synthesia: ویدیو با آواتار AI<br>
+                                • Descript: ویرایش ویدیو با متن</p>
+                                
+                                <div style="background: var(--light-gray); padding: 1rem; border-radius: 10px; margin: 1rem 0;">
+                                    <strong>💡 نکته مهم:</strong> در رشته تولید محتوای آموزشی الکترونیکی ما، همه این ابزارها به صورت عملی آموزش داده می‌شوند!
+                                </div>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin: 1.5rem 0; font-size: 0.9rem; color: var(--text-muted);">
+                                <span><i class="fas fa-user" style="margin-left: 0.5rem;"></i>رعنا پرموزه</span>
+                                <span><i class="fas fa-eye" style="margin-left: 0.5rem;"></i>۹۸۹ بازدید</span>
+                            </div>
+                            <button onclick="hideFullArticle('article2')" style="width: 100%; background: var(--text-muted); color: white; border: none; padding: 0.75rem; border-radius: var(--radius-medium); font-weight: 600; cursor: pointer; transition: var(--transition-fast);">بستن مطلب</button>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="blog-card" style="background: var(--bg-secondary); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); border: 2px solid var(--primary-blue); transition: var(--transition-normal);">
+                    <div style="background: var(--primary-blue); padding: 2rem; text-align: center;">
+                        <i class="fas fa-graduation-cap" style="font-size: 3rem; color: var(--white); margin-bottom: 1rem;"></i>
+                        <h4 style="color: var(--white); font-size: 1.3rem; font-weight: 600; margin: 0; font-family: 'Vazirmatn', sans-serif;">آینده‌های شغلی فن‌آموزان</h4>
+                    </div>
+                    <div style="padding: 2rem;">
+                        <div id="article3-preview">
+                            <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.6;">بررسی کامل فرصت‌های شغلی، حقوق و دستمزد، مسیرهای پیشرفت و نکات مهم برای ورود موفق به بازار کار فناوری</p>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; font-size: 0.9rem; color: var(--text-muted);">
+                                <span><i class="fas fa-user" style="margin-left: 0.5rem;"></i>رعنا پرموزه</span>
+                                <span><i class="fas fa-eye" style="margin-left: 0.5rem;"></i>۱,۵۶۷ بازدید</span>
+                            </div>
+                            <button onclick="showFullArticle('article3')" style="width: 100%; background: var(--dark-blue); color: white; border: none; padding: 0.75rem; border-radius: var(--radius-medium); font-weight: 600; cursor: pointer; transition: var(--transition-fast);">ادامه مطلب</button>
+                        </div>
+                        <div id="article3-full" style="display: none;">
+                            <div style="text-align: right; line-height: 1.8; color: var(--text-primary);">
+                                <h5 style="color: var(--dark-blue); margin-bottom: 1rem;">🚀 آینده‌های شغلی پرطرفدار</h5>
+                                
+                                <p style="margin-bottom: 1rem;"><strong>💻 توسعه‌دهنده وب:</strong><br>
+                                حقوق: ۱۵-۵۰ میلیون تومان<br>
+                                مهارت‌ها: HTML, CSS, JavaScript, PHP, MySQL<br>
+                                محل کار: شرکت‌های فناوری، فریلنسری، استارتاپ‌ها</p>
+                                
+                                <p style="margin-bottom: 1rem;"><strong>🎨 طراح UI/UX:</strong><br>
+                                حقوق: ۱۲-۴۰ میلیون تومان<br>
+                                مهارت‌ها: Figma, Adobe XD, تحقیق کاربر<br>
+                                محل کار: آژانس‌های دیجیتال، شرکت‌های بزرگ</p>
+                                
+                                <p style="margin-bottom: 1rem;"><strong>📱 توسعه‌دهنده موبایل:</strong><br>
+                                حقوق: ۲۰-۶۰ میلیون تومان<br>
+                                مهارت‌ها: React Native, Flutter, Swift<br>
+                                محل کار: شرکت‌های اپلیکیشن، بانک‌ها</p>
+                                
+                                <p style="margin-bottom: 1rem;"><strong>🎬 تولیدکننده محتوا:</strong><br>
+                                حقوق: ۱۰-۳۵ میلیون تومان<br>
+                                مهارت‌ها: Adobe Premiere, After Effects, استراتژی محتوا<br>
+                                محل کار: شبکه‌های اجتماعی، آژانس‌های تبلیغاتی</p>
+                                
+                                <p style="margin-bottom: 1rem;"><strong>🤖 متخصص هوش مصنوعی:</strong><br>
+                                حقوق: ۳۰-۱۰۰ میلیون تومان<br>
+                                مهارت‌ها: Python, Machine Learning, Deep Learning<br>
+                                محل کار: شرکت‌های فناوری پیشرفته</p>
+                                
+                                <div style="background: var(--light-gray); padding: 1rem; border-radius: 10px; margin: 1rem 0;">
+                                    <strong>🎯 راز موفقیت:</strong> ترکیب مهارت‌های فنی با مهارت‌های نرم مثل کار تیمی، ارتباط مؤثر و حل مسئله!
+                                </div>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin: 1.5rem 0; font-size: 0.9rem; color: var(--text-muted);">
+                                <span><i class="fas fa-user" style="margin-left: 0.5rem;"></i>رعنا پرموزه</span>
+                                <span><i class="fas fa-eye" style="margin-left: 0.5rem;"></i>۱,۵۶۷ بازدید</span>
+                            </div>
+                            <button onclick="hideFullArticle('article3')" style="width: 100%; background: var(--text-muted); color: white; border: none; padding: 0.75rem; border-radius: var(--radius-medium); font-weight: 600; cursor: pointer; transition: var(--transition-fast);">بستن مطلب</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Reports Section -->
+    <section class="section resources-section">
+        <div class="container">
+            <h3 class="section-title">گزارش‌های عملکرد سالانه</h3>
+            
+            <div class="resources-grid">
+                <div class="resource-category fade-in-up">
+                    <div class="category-header">
+                        <i class="fas fa-chart-bar"></i>
+                        <h4>آرشیو گزارش‌های رسمی</h4>
+                    </div>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <div class="resource-info">
+                                <h5>گزارش عملکرد سال تحصیلی 1402-1403</h5>
+                                <p>گزارش جامع فعالیت‌های آموزشی و پرورشی هنرستان‌های کامپیوتر شهرستان زرین‌دشت</p>
+                                <a href="https://drive.google.com/file/d/1kgTuGpCg3mjpKZlVtE-HqPl0UCj3q0CH/view?usp=drive_link" target="_blank" rel="noopener noreferrer">دانلود گزارش</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <div class="resource-info">
+                                <h5>گزارش عملکرد سال تحصیلی 1403-1404</h5>
+                                <p>گزارش جامع فعالیت‌های آموزشی و پرورشی هنرستان‌های کامپیوتر شهرستان زرین‌دشت</p>
+                                <a href="https://drive.google.com/file/d/18rcNuo-kM4wrmtljy-uDN-DMWzr28U-C/view?usp=drive_link" target="_blank" rel="noopener noreferrer">دانلود گزارش</a>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <i class="fas fa-info-circle"></i>
+                            <div class="resource-info">
+                                <h5>راهنمای بارگذاری</h5>
+                                <p>شما می‌توانید فایل‌های PDF گزارش‌های عملکرد جدید را در این بخش بارگذاری کنید.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form Section -->
+    <section class="section" style="background: var(--bg-secondary); padding: 4rem 0;">
+        <div class="container">
+            <h3 class="section-title">فرم ثبت نام</h3>
+            <div style="max-width: 600px; margin: 0 auto;">
+                <form id="registrationForm" style="background: var(--white); padding: 3rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); border: 2px solid var(--primary-blue);">
+                    <div style="margin-bottom: 2rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; color: var(--text-primary); font-weight: 600; font-family: 'Vazirmatn', sans-serif;">نام:</label>
+                        <input type="text" id="firstName" required style="width: 100%; padding: 1rem; border: 2px solid var(--bg-tertiary); border-radius: var(--radius-md); font-size: 1rem; background: var(--bg-secondary); color: var(--text-primary); font-family: 'Vazirmatn', sans-serif;">
+                    </div>
+                    
+                    <div style="margin-bottom: 2rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; color: var(--text-primary); font-weight: 600; font-family: 'Vazirmatn', sans-serif;">نام خانوادگی:</label>
+                        <input type="text" id="lastName" required style="width: 100%; padding: 1rem; border: 2px solid var(--bg-tertiary); border-radius: var(--radius-md); font-size: 1rem; background: var(--bg-secondary); color: var(--text-primary); font-family: 'Vazirmatn', sans-serif;">
+                    </div>
+                    
+                    <div style="margin-bottom: 2rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; color: var(--text-primary); font-weight: 600; font-family: 'Vazirmatn', sans-serif;">شماره تماس:</label>
+                        <input type="tel" id="phone" required style="width: 100%; padding: 1rem; border: 2px solid var(--bg-tertiary); border-radius: var(--radius-md); font-size: 1rem; background: var(--bg-secondary); color: var(--text-primary); font-family: 'Vazirmatn', sans-serif;">
+                    </div>
+                    
+                    <div style="margin-bottom: 2rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; color: var(--text-primary); font-weight: 600; font-family: 'Vazirmatn', sans-serif;">ایمیل:</label>
+                        <input type="email" id="email" required style="width: 100%; padding: 1rem; border: 2px solid var(--bg-tertiary); border-radius: var(--radius-md); font-size: 1rem; background: var(--bg-secondary); color: var(--text-primary); font-family: 'Vazirmatn', sans-serif;">
+                    </div>
+                    
+                    <div style="margin-bottom: 2rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; color: var(--text-primary); font-weight: 600; font-family: 'Vazirmatn', sans-serif;">پیام:</label>
+                        <textarea id="message" rows="4" style="width: 100%; padding: 1rem; border: 2px solid var(--bg-tertiary); border-radius: var(--radius-md); font-size: 1rem; background: var(--bg-secondary); color: var(--text-primary); resize: vertical; font-family: 'Vazirmatn', sans-serif;"></textarea>
+                    </div>
+                    
+                    <button type="submit" style="width: 100%; padding: 1.25rem; background: var(--primary-blue); color: var(--white); border: none; border-radius: var(--radius-md); font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: var(--transition-fast); box-shadow: var(--shadow-lg); font-family: 'Vazirmatn', sans-serif;">
+                        <i class="fas fa-paper-plane" style="margin-left: 0.5rem;"></i>
+                        ثبت نام
+                    </button>
+                </form>
+                
+                <div id="formMessage" style="margin-top: 1rem; padding: 1rem; border-radius: var(--radius-md); display: none; font-family: 'Vazirmatn', sans-serif;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Assistant Section -->
+    <section class="section" style="background: var(--primary-blue); padding: 4rem 0;">
+        <div class="container">
+            <h3 class="section-title" style="color: var(--white);">دستیار هوش مصنوعی زرین</h3>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div id="chatContainer" style="background: var(--white); border-radius: var(--radius-xl); padding: 2rem; border: 2px solid var(--bg-tertiary); box-shadow: var(--shadow-lg);">
+                    <div id="chatMessages" style="height: 400px; overflow-y: auto; margin-bottom: 1rem; padding: 1rem; background: var(--bg-secondary); border-radius: var(--radius-lg); border: 2px solid var(--bg-tertiary);">
+                        <div class="ai-message" style="background: var(--white); color: var(--text-primary); padding: 1rem; border-radius: var(--radius-lg); margin-bottom: 1rem; max-width: 80%; border: 2px solid var(--primary-blue); box-shadow: var(--shadow-md);">
+                            <strong style="color: var(--primary-blue);">دستیار زرین:</strong> سلام! من دستیار هوش مصنوعی فن‌آموز زرین هستم. می‌تونم در مورد رشته‌های تخصصی، منابع آموزشی، هنرستان‌ها و هر سوال دیگه‌ای راهنماییتون کنم. چطور می‌تونم کمکتون کنم؟
+                        </div>
+                    </div>
+                    
+                    <div style="display: flex; gap: 1rem;">
+                        <input type="text" id="userInput" placeholder="سوال خود را بپرسید..." style="flex: 1; padding: 1rem; border: 2px solid var(--bg-tertiary); border-radius: var(--radius-md); font-size: 1rem; background: var(--bg-secondary); color: var(--text-primary); font-family: 'Vazirmatn', sans-serif;">
+                        <button id="sendButton" style="padding: 1rem 2rem; background: var(--primary-blue); color: var(--white); border: none; border-radius: var(--radius-md); font-weight: 600; cursor: pointer; transition: var(--transition-fast); box-shadow: var(--shadow-md); font-family: 'Vazirmatn', sans-serif;">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="section" style="background: var(--bg-secondary); padding: 4rem 0;">
+        <div class="container">
+            <h3 class="section-title">مرکز پشتیبانی و ارتباطات</h3>
+            <div class="support-grid">
+                <div class="support-card slide-in-left" style="background: var(--white); color: var(--text-primary); border: 2px solid var(--primary-blue);">
+                    <h4><i class="fab fa-whatsapp" style="color: var(--success);"></i> پشتیبانی واتساپ</h4>
+                    <p>ارتباط مستقیم و سریع با تیم پشتیبانی فنی از طریق واتساپ</p>
+                    <a href="https://wa.me/989372565994?text=سلام%20وقت%20بخیر" target="_blank" rel="noopener noreferrer" style="background: var(--primary-blue); color: var(--white); font-family: 'Vazirmatn', sans-serif;">
+                        شروع گفتگو
+                    </a>
+                </div>
+
+                <div class="support-card slide-in-right" style="background: var(--primary-blue); color: var(--white); border: 2px solid var(--white);">
+                    <h4><i class="fab fa-telegram" style="color: var(--white);"></i> کانال تلگرام</h4>
+                    <p>عضویت در کانال رسمی فن آموز زرین برای دریافت آخرین اخبار و منابع</p>
+                    <a href="https://t.me/cszarindasht" target="_blank" rel="noopener noreferrer" style="background: var(--white); color: var(--primary-blue); font-family: 'Vazirmatn', sans-serif;">
+                        عضویت در کانال
+                    </a>
+                </div>
+
+                <div class="support-card slide-in-left" style="background: var(--bg-tertiary); color: var(--text-primary); border: 2px solid var(--primary-blue);">
+                    <h4><i class="fas fa-sms" style="color: var(--primary-blue);"></i> پیامک مستقیم</h4>
+                    <p>ارسال پیامک برای دریافت اطلاعات سریع و پشتیبانی فوری</p>
+                    <a href="sms:09372565994" style="background: var(--primary-blue); color: var(--white); font-family: 'Vazirmatn', sans-serif;">
+                        ارسال پیامک
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <div class="logo" style="width: 60px; height: 60px; font-size: 1.5rem;" role="img" aria-label="لوگوی فن‌آموز زرین">
+                            <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <h4>فن‌آموز زرین - استان فارس</h4>
+                        </div>
+                    </div>
+                    <p>مرکز تخصصی آموزش فنی و حرفه‌ای</p>
+                    <p>پیشرو در آموزش فناوری‌های نوین و تولید محتوای دیجیتال</p>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; color: rgba(255,255,255,0.7);">
+                        <i class="fas fa-map-marker-alt" style="margin-left: 0.5rem;"></i>
+                        زرین‌دشت، استان فارس، ایران
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>نقشه سایت</h4>
+                    <div class="footer-links">
+                        <a href="#team">
+                            <i class="fas fa-users"></i>تیم متخصصان
+                        </a>
+                        <a href="#fields">
+                            <i class="fas fa-code"></i>رشته‌های تخصصی
+                        </a>
+                        <a href="#schools">
+                            <i class="fas fa-school"></i>هنرستان‌ها
+                        </a>
+                        <a href="#resources">
+                            <i class="fas fa-book"></i>منابع آموزشی
+                        </a>
+                        <a href="#support">
+                            <i class="fas fa-headset"></i>پشتیبانی
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>ارتباط مستقیم</h4>
+                    <div class="footer-links">
+                        <a href="https://t.me/cszarindasht" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-telegram"></i>کانال تلگرام
+                        </a>
+                        <a href="mailto:info@fanamooz-zarin.ir">
+                            <i class="fas fa-envelope"></i>ایمیل پشتیبانی
+                        </a>
+                        <a href="https://wa.me/989372565994" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i>واتساپ
+                        </a>
+                        <a href="tel:+989372565994">
+                            <i class="fas fa-phone"></i>۰۹۳۷-۲۵۶-۵۹۹۴
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>رشته‌های تخصصی</h4>
+                    <p>توسعه دهنده پایگاه‌های اینترنتی</p>
+                    <p>تولید محتوای آموزشی الکترونیکی</p>
+                    <p>سیستم‌های هوشمند و AI</p>
+                    <div style="margin-top: 1rem;">
+                        <h5 style="color: var(--accent-color); margin-bottom: 0.5rem;">کلمات کلیدی:</h5>
+                        <p style="font-size: 0.85rem; color: rgba(255,255,255,0.7); line-height: 1.4;">
+                            آموزش کامپیوتر زرین‌دشت، دوره‌های فنی حرفه‌ای، یادگیری برنامه‌نویسی، PHP و MySQL، تولید محتوای دیجیتال
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; ۱۴۰۳ فن‌آموز زرین - استان فارس | طراحی و توسعه با ❤️ توسط تیم فن‌آموز زرین</p>
+                <p style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--luxury-gold); text-shadow: 0 1px 2px rgba(0,0,0,0.3);">
+                    نویسنده: رعنا پرموزه | مدرسه والفجر<br>
+                    جایی که دانش و تجربه با عشق به پرورش ترکیب می‌شوند ✨
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add loading animation to elements when they come into view
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.field-card, .school-card, .team-category, .resource-category, .support-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Mobile menu functionality
+        function toggleMobileMenu() {
+            const mobileNav = document.getElementById('mobileNav');
+            mobileNav.classList.toggle('active');
+            
+            // Prevent body scroll when menu is open
+            if (mobileNav.classList.contains('active')) {
+                document.body.style.overflow = 'hidden';
+            } else {
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.mobile-nav-item a').forEach(link => {
+            link.addEventListener('click', () => {
+                toggleMobileMenu();
+            });
+        });
+
+        // Add hover effects for better interactivity
+        document.querySelectorAll('.resource-item, .course-list li, .team-list li').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateX(-4px)';
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateX(0)';
+            });
+        });
+
+        // Project cards hover effects
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-4px)';
+                this.style.borderColor = 'var(--dark-blue)';
+                this.style.boxShadow = 'var(--shadow-medium)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.borderColor = 'var(--pure-white)';
+                this.style.boxShadow = 'var(--shadow-light)';
+            });
+        });
+
+        // Challenge cards hover effects
+        document.querySelectorAll('.challenge-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-4px)';
+                this.style.borderColor = 'var(--dark-blue)';
+                this.style.boxShadow = 'var(--shadow-medium)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.borderColor = 'var(--pure-white)';
+                this.style.boxShadow = 'var(--shadow-light)';
+            });
+        });
+
+        // Blog cards hover effects
+        document.querySelectorAll('.blog-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-4px)';
+                this.style.borderColor = 'var(--dark-blue)';
+                this.style.boxShadow = 'var(--shadow-medium)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.borderColor = 'var(--pure-white)';
+                this.style.boxShadow = 'var(--shadow-light)';
+            });
+        });
+
+        // Gallery items hover effects
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-4px)';
+                this.style.borderColor = 'var(--dark-blue)';
+                this.style.boxShadow = 'var(--shadow-medium)';
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.borderColor = 'var(--light-gray)';
+                this.style.boxShadow = 'var(--shadow-light)';
+            });
+        });
+
+        // Event cards hover effects
+        document.querySelectorAll('.event-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-4px)';
+                this.style.borderColor = 'var(--dark-blue)';
+                this.style.boxShadow = 'var(--shadow-medium)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.borderColor = 'var(--pure-white)';
+                this.style.boxShadow = 'var(--shadow-light)';
+            });
+        });
+
+        // Parallax scrolling effect for hero
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallax = document.querySelector('.hero-parallax');
+            if (parallax) {
+                const speed = scrolled * 0.5;
+                parallax.style.transform = `translateY(${speed}px)`;
+            }
+        });
+
+        // Dark Mode Toggle Functionality
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const body = document.body;
+        
+        // Check for saved dark mode preference
+        const isDarkMode = localStorage.getItem('darkMode') === 'true';
+        if (isDarkMode) {
+            body.classList.add('dark-mode');
+            darkModeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+        }
+        
+        darkModeToggle.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            const isDark = body.classList.contains('dark-mode');
+            
+            // Update button icon
+            darkModeToggle.innerHTML = isDark ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+            
+            // Save preference
+            localStorage.setItem('darkMode', isDark);
+        });
+
+        // Property cards hover effects
+        document.querySelectorAll('.property-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-4px)';
+                this.style.borderColor = 'var(--dark-blue)';
+                this.style.boxShadow = 'var(--shadow-medium)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.borderColor = 'var(--light-gray)';
+                this.style.boxShadow = 'var(--shadow-card)';
+            });
+        });
+
+        // Registration form functionality
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const firstName = document.getElementById('firstName').value;
+            const lastName = document.getElementById('lastName').value;
+            const phone = document.getElementById('phone').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            const formMessage = document.getElementById('formMessage');
+            
+            // Simple validation
+            if (!firstName || !lastName || !phone || !email) {
+                formMessage.style.display = 'block';
+                formMessage.style.background = 'var(--danger)';
+                formMessage.style.color = 'var(--white)';
+                formMessage.innerHTML = '<i class="fas fa-exclamation-triangle"></i> لطفاً تمام فیلدهای ضروری را پر کنید.';
+                return;
+            }
+            
+            // Success message
+            formMessage.style.display = 'block';
+            formMessage.style.background = 'var(--success)';
+            formMessage.style.color = 'var(--white)';
+            formMessage.innerHTML = '<i class="fas fa-check-circle"></i> ثبت نام شما با موفقیت انجام شد! به زودی با شما تماس خواهیم گرفت.';
+            
+            // Clear form
+            this.reset();
+            
+            // Hide message after 5 seconds
+            setTimeout(() => {
+                formMessage.style.display = 'none';
+            }, 5000);
+        });
+
+        // AI Assistant functionality
+        const aiResponses = {
+            // Greetings
+            'سلام': 'سلام و درود! 🌟 من دستیار هوش مصنوعی فن‌آموز زرین هستم. چه کمکی از دستم برمیاد؟',
+            'صبح بخیر': 'صبح شما بخیر! ☀️ امیدوارم روز خوبی داشته باشید. چطور می‌تونم راهنماییتون کنم؟',
+            'عصر بخیر': 'عصر شما بخیر! 🌅 خوشحالم که با شما صحبت می‌کنم. چه سوالی دارید؟',
+            'شب بخیر': 'شب شما بخیر! 🌙 حتی شب‌ها هم در خدمتتون هستم. چطور می‌تونم کمک کنم؟',
+            'احوال': 'ممنون که پرسیدید! 😊 من همیشه آماده کمک به شما هستم. شما چطورید؟ چه کاری برایتان انجام بدم؟',
+            'خوبی': 'بله خیلی خوبم، ممنون! 💙 امیدوارم شما هم حالتون عالی باشه. چه کمکی نیاز دارید؟',
+            
+            // About the author
+            'نویسنده': 'این سایت فوق‌العاده توسط رعنا پرموزه، دانش‌آموز با استعداد مدرسه والفجر نوشته شده! 👩‍💻✨ ایشون با عشق و تلاش زیادی این پلتفرم رو برای همه دانش‌آموزان عزیز ساختن.',
+            'رعنا': 'رعنا پرموزه نویسنده و طراح این سایت زیباست! 🌟 ایشون دانش‌آموز مدرسه والفجر هستن و با مهارت بالا این پلتفرم آموزشی رو برای همه ما ساختن.',
+            'پرموزه': 'بله! رعنا پرموزه نویسنده این سایت هست. ایشون با تخصص و علاقه زیادی این کار رو انجام دادن. 💪',
+            
+            // About fields
+            'رشته': 'ما دو رشته فوق‌العاده داریم: 🔥\n1️⃣ تولید‌کننده و توسعه‌دهنده پایگاه‌های اینترنتی (برنامه‌نویسی وب)\n2️⃣ تولید محتوای آموزشی الکترونیکی (طراحی و ملتی‌مدیا)\nکدوم بیشتر علاقه‌تون رو جلب می‌کنه؟',
+            'برنامه نویسی': 'برنامه‌نویسی دنیای شگفت‌انگیزیه! 💻 تو رشته توسعه وب ما HTML, CSS, JavaScript, PHP و MySQL یاد می‌گیرید. از صفر تا حرفه‌ای!',
+            'وب': 'توسعه وب یکی از پرطرفدارترین رشته‌هاست! 🌐 شما می‌تونید وبسایت‌های زیبا و کاربردی بسازید. علاقه‌مندید؟',
+            'محتوا': 'تولید محتوا هنر آینده‌ست! 🎨 با Adobe Premiere, Photoshop, Animate و ابزارهای مدرن محتوای خلاقانه بسازید.',
+            
+            // About schools
+            'هنرستان': 'ما ۴ هنرستان عالی داریم: 🏫\n🔹 زینب کبری (مدیر: فاطمه بروانیا)\n🔹 والفجر (مدیر: زهرا پوررستمی) \n🔹 شهید پاکیزه خو (مدیر: فاطمه تروال)\n🔹 شهید باهنر (مدیر: عباس امیری)\nکدوم رو می‌خواید بیشتر بدونید؟',
+            'زینب': 'هنرستان زینب کبری یکی از بهترین‌هاست! 🌟 رشته‌های وب، محتوا و طراحی لباس داره. مدیرش خانم فاطمه بروانیا هستن.',
+            'والفجر': 'مدرسه والفجر جای خاصیه! 💎 همونجا که نویسنده این سایت (رعنا پرموزه) درس می‌خونه. رشته‌های محتوا و حسابداری داره.',
+            
+            // About resources
+            'منابع': 'منابع ما فوق‌العاده‌ان! 📚 شامل:\n📖 کتاب‌های کاردانش رسمی\n📝 جزوات تخصصی\n🤖 ابزارهای هوش مصنوعی پیشرفته\n🌐 پلتفرم‌های آنلاین معتبر\nکدوم بیشتر نیاز دارید؟',
+            'کتاب': 'کتاب‌های ما از دفتر تألیف و چاپ کتب درسی هستن و کاملاً رسمی و معتبرن! 📚✅',
+            'هوش مصنوعی': 'ابزارهای AI ما شامل ChatGPT, Gemini, Claude, Midjourney, Adobe Firefly و خیلی بیشتر! 🤖⚡ آینده با هوش مصنوعیه!',
+            
+            // Contact info
+            'تماس': 'راه‌های ارتباطی ما: 📞\n📱 واتساپ: ۰۹۳۷۲۵۶۵۹۹۴\n📢 تلگرام: @cszarindasht\n✉️ ایمیل: info@fanamooz-zarin.ir\nهر وقت نیاز داشتید در خدمتیم!',
+            'واتساپ': 'واتساپ ما: ۰۹۳۷۲۵۶۵۹۹۴ 📱 مستقیماً پیام بدید، سریع جواب می‌دیم!',
+            'تلگرام': 'کانال تلگرام ما: @cszarindasht 📢 حتماً عضو بشید تا از آخرین اخبار باخبر بشید!',
+            
+            // Registration
+            'ثبت نام': 'ثبت نام خیلی راحته! 📝 فرم بالای همین صفحه رو پر کنید یا مستقیماً با ۰۹۳۷۲۵۶۵۹۹۴ تماس بگیرید. ما منتظریم! 🤗',
+            
+            // Challenges
+            'چالش': 'چالش‌های هفتگی ما عالین! 🏆 الان چالش ساخت وبسایت شخصی و تولید ویدیو آموزشی فعاله. شرکت می‌کنید؟',
+            
+            // About website
+            'سایت': 'این سایت با عشق و تلاش رعنا پرموزه از مدرسه والفجر ساخته شده! 💝 مخصوص دانش‌آموزان عزیز استان فارس - زرین‌دشت طراحی شده.',
+            'زرین دشت': 'زرین‌دشت شهر زیبای ما تو استان فارسه! 🌸 اینجا مرکز تعالی آموزشی فن‌آموز زرین فعالیت می‌کنه.',
+            
+            // Motivational
+            'ممنون': 'خواهش می‌کنم! 😊 خوشحالم که تونستم کمکتون کنم. سوال دیگه‌ای دارید؟',
+            'متشکرم': 'قابلی نداره! 🙏 همیشه در خدمتتون هستم. موفق باشید!',
+            'عالی': 'خیلی خوشحالم که راضی هستید! 🌟 اگه سوال دیگه‌ای داشتید، بپرسید.',
+            
+            // Default response
+            'default': 'سوال جالبی پرسیدید! 🤔 من سعی می‌کنم بهترین پاسخ رو بدم، ولی برای اطلاعات دقیق‌تر با شماره ۰۹۳۷۲۵۶۵۹۹۴ تماس بگیرید. تیم ما آماده راهنماییتون هست! 💪'
+        };
+
+        function getAIResponse(userMessage) {
+            const message = userMessage.toLowerCase();
+            
+            for (let key in aiResponses) {
+                if (message.includes(key)) {
+                    return aiResponses[key];
+                }
+            }
+            
+            return aiResponses['default'];
+        }
+
+        function addMessage(message, isUser = false) {
+            const chatMessages = document.getElementById('chatMessages');
+            const messageDiv = document.createElement('div');
+            
+            if (isUser) {
+                messageDiv.style.cssText = 'background: var(--bg-tertiary); color: var(--text-primary); padding: 1rem; border-radius: var(--radius-lg); margin-bottom: 1rem; max-width: 80%; margin-right: auto; margin-left: 20%; text-align: right; border: 2px solid var(--primary-blue); box-shadow: var(--shadow-md); font-family: "Vazirmatn", sans-serif;';
+                messageDiv.innerHTML = `<strong style="color: var(--primary-blue);">شما:</strong> ${message}`;
+            } else {
+                messageDiv.style.cssText = 'background: var(--white); color: var(--text-primary); padding: 1rem; border-radius: var(--radius-lg); margin-bottom: 1rem; max-width: 80%; border: 2px solid var(--primary-blue); box-shadow: var(--shadow-md); font-family: "Vazirmatn", sans-serif;';
+                messageDiv.innerHTML = `<strong style="color: var(--primary-blue);">دستیار زرین:</strong> ${message}`;
+            }
+            
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        document.getElementById('sendButton').addEventListener('click', function() {
+            const userInput = document.getElementById('userInput');
+            const message = userInput.value.trim();
+            
+            if (message) {
+                addMessage(message, true);
+                
+                setTimeout(() => {
+                    const response = getAIResponse(message);
+                    addMessage(response);
+                }, 1000);
+                
+                userInput.value = '';
+            }
+        });
+
+        document.getElementById('userInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                document.getElementById('sendButton').click();
+            }
+        });
+
+        // Blog article functions
+        function showFullArticle(articleId) {
+            document.getElementById(articleId + '-preview').style.display = 'none';
+            document.getElementById(articleId + '-full').style.display = 'block';
+        }
+
+        function hideFullArticle(articleId) {
+            document.getElementById(articleId + '-preview').style.display = 'block';
+            document.getElementById(articleId + '-full').style.display = 'none';
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9863c97a34fbd217',t:'MTc1OTA2ODIzNi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
